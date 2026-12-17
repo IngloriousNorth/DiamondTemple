@@ -912,13 +912,6 @@ const graph = {
 			ai: true
 		},
 		{
-			index: "arya_aristocracy_spirit",
-			quotation: "The true nobleman (Arya) is defined not by blood, but by the inner conquest of the self—an elite of spiritual combatants who stand above the conditioned mass of reactions.",
-			src: "Traditionalist Synthesis on Arya and Kingship",
-			pages: ["Eastern Lexicon", "Aristocracy", "Arya"],
-			ai: true
-		},
-		{
       		index: "apparitional_city",
      		"quotation": "This is not the True Nirvana, it is only... My Apparition! The single-vehicle is the only, True Nirvana.",
       		"src": "The Lotus Sutra, Chapter 7: The Parable of the Apparitional City"
