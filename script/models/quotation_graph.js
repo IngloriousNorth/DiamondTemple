@@ -1,6 +1,12 @@
 const graph = {
 	nodes : [
 		{
+			index: "taoist_yoga",
+			quotation: "Do your own work, and then let it go.",
+			src : "Tao Te Ching",
+			ai : false
+		},
+		{
 			index : "lotus_omniscience",
 			quotation : "Even though the buddhas of the future <br> Will teach innumerable paths to the Dharma <br> Their teachings will actually be <br> For the sake of the Single Vehicle... <br> The Leaders will teach thru Skillful Means.",
 			src: "The Lotus Sutra",
