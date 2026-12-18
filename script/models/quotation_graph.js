@@ -482,7 +482,7 @@ const graph = {
 		},
 		{
 			index : "russell_logic",
-			quotation: "To form a universe of discourse argues... no further kind of connexion. The importance attached by certain monistic writers to the fact that any chaos may become a universe by merely being named, is to me incomprehensible."
+			quotation: "To form a universe of discourse argues, as this example shows, no further kind of connexion. The importance attached by certain monistic writers to the fact that any chaos may become a universe by merely being named, is to me incomprehensible."
 			,
 			src: "Bertrand Russell, Human Knowledge: Its Scope and Limits",
 			ai: false
