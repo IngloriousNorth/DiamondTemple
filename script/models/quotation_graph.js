@@ -2039,13 +2039,13 @@ const graph = {
 		},
 		{
 			start : "diamond_transformation",
-			end : "tao_yoga",
+			end : "taoist_yoga",
 			pages : ["Tao", "Yogacara", "Conquest", "Self", "Diamond Sutra"] 
 		},
 		{
-			start : "tao_yoga",
+			start : "taoist_yoga",
 			end : "bhagavad_yoga",
-			pages : ["Tao", "Conquest", "Self", "Kant", "Yogacara]
+			pages : ["Tao", "Conquest", "Self", "Kant", "Yogacara"]
 		}
 };
 
