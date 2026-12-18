@@ -870,7 +870,7 @@ const graph = {
 		},
 		{
 			index: "nietzsche_gateway_moment",
-			quotation: "Behold this moment! From this gateway *Moment* a long, eternal lane runs backward: behind us lies an eternity. Must not whatever can walk have walked on this lane before?",
+			quotation: "Behold this moment! From this gateway Moment a long, eternal lane runs backward: behind us lies an eternity. Must not whatever can walk have walked on this lane before?",
 			src: "Friedrich Nietzsche, Thus Spoke Zarathustra (On Vision and Riddle)",
 			pages: ["Western Thinkers", "Nietzsche", "Time"],
 			ai: true
@@ -887,13 +887,6 @@ const graph = {
 			quotation: "The noble one (Arya) is so called because of noble qualities; the Arhat has destroyed the enemy of defilements, crossed the ocean of becoming, and stands firm in the unconditioned truth.",
 			src: "Early Buddhist & Vedic Lexicon (Arya / Arhat Synthesis)",
 			pages: ["Eastern Lexicon", "Dharma"],
-			ai: true
-		},
-		{
-			index: "eckhart_ground_soul",
-			quotation: "The eye with which God sees me is the same eye with which I see Him; my eye and His eye are one eye, one seeing, one knowing, and one love.",
-			src: "Meister Eckhart, Sermons",
-			pages: ["Western Thinkers", "Self-Nature"],
 			ai: true
 		},
 		{
