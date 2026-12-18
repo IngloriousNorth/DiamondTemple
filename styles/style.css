@@ -63,7 +63,7 @@ q:before, q:after {
     z-index:999;
     position:absolute;
     height:100%;
-
+    margin-bottom:220px;
 }
 
 /* If using a custom wrapper span like <span class="dropcap">T</span> */
