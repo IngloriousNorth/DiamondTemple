@@ -2052,6 +2052,6 @@ const graph = {
 			end : "bhagavad_yoga",
 			pages : ["Tao", "Conquest", "Self", "Kant", "Yogacara"]
 		}
-};
+];
 
 export default { graph };
