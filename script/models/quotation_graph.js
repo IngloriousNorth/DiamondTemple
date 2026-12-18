@@ -2043,8 +2043,17 @@ const graph = {
 			start : "hegelian_master",
 			end : "tao_conquest",
 			pages : ["MythOS", "Tao", "Conquest", "Hegel", "Self", "Eternity"]
+		},
+		{
+			start : "diamond_transformation",
+			end : "tao_yoga",
+			pages : ["Tao", "Yogacara", "Conquest", "Self", "Diamond Sutra"] 
+		},
+		{
+			start : "tao_yoga",
+			end : "bhagavad_yoga",
+			pages : ["Tao", "Conquest", "Self", "Kant", "Yogacara]
 		}
-	]
 };
 
 export default { graph };
