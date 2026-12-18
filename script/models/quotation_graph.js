@@ -916,7 +916,7 @@ const graph = {
       		"src": "The Lotus Sutra, Chapter 7: The Parable of the Apparitional City"
         },
 		{
-			index: "heidegger_circle",
+			index: "heidegger_hermeneutic_circle",
 			"quotation" : "This [Hermeneutic Circle] is not a circle in which any random kind of knowledge may move; it is not a metaphor, but the structural expression of the existentiality of Dasein itself.",
 			"src" : "Martin Heidegger, Being and Time"
 		}
