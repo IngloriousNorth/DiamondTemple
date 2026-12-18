@@ -2,7 +2,7 @@ const graph = {
 	nodes : [
 		{
 			index: "taoist_yoga",
-			quotation: "Do your own work, and then let it go.",
+			quotation: "Do your own work, and let it go.",
 			src : "Tao Te Ching",
 			ai : false
 		},
