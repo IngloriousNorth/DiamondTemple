@@ -1,6 +1,12 @@
 const graph = {
 	nodes : [
 		{
+			index: "taoist_yoga",
+			quotation: "Do your own work, and let it go.",
+			src : "Tao Te Ching",
+			ai : false
+		},
+		{
 			index : "lotus_omniscience",
 			quotation : "Even though the buddhas of the future <br> Will teach innumerable paths to the Dharma <br> Their teachings will actually be <br> For the sake of the Single Vehicle... <br> The Leaders will teach thru Skillful Means.",
 			src: "The Lotus Sutra",
@@ -314,12 +320,6 @@ const graph = {
 			ai: false
 		},
 		{
-			index : "lotus_omniscience",
-			quotation : "Even though the buddhas of the future <br> Will teach innumerable paths to the Dharma <br> Their teachings will actually be <br> For the sake of the Single Vehicle... <br> The Leaders will teach thru Skillful Means.",
-			src: "The Lotus Sutra",
-			ai: false
-		},
-		{
 			index : "emerald_sun",
 			quotation : "When ye have gained the light of all wisdom, <br> Free shall ye be to shine in the ether -- <br> One of the Suns that Light outer darkness -- <br> One of the Space-born grown into Light."
 			,
@@ -482,7 +482,7 @@ const graph = {
 		},
 		{
 			index : "russell_logic",
-			quotation: "To form a universe of discourse argues... no further kind of connexion. The importance attached by certain monistic writers to the fact that any chaos may become a universe by merely being named, is to me incomprehensible."
+			quotation: "To form a universe of discourse argues, as this example shows, no further kind of connexion. The importance attached by certain monistic writers to the fact that any chaos may become a universe by merely being named, is to me incomprehensible."
 			,
 			src: "Bertrand Russell, Human Knowledge: Its Scope and Limits",
 			ai: false
@@ -870,14 +870,14 @@ const graph = {
 		},
 		{
 			index: "nietzsche_gateway_moment",
-			quotation: "Behold this moment! From this gateway *Moment* a long, eternal lane runs backward: behind us lies an eternity. Must not whatever can walk have walked on this lane before?",
+			quotation: "Behold this moment! From this gateway Moment a long, eternal lane runs backward: behind us lies an eternity. Must not whatever can walk have walked on this lane before?",
 			src: "Friedrich Nietzsche, Thus Spoke Zarathustra (On Vision and Riddle)",
 			pages: ["Western Thinkers", "Nietzsche", "Time"],
 			ai: true
 		},
 		{
 			index: "samadhiraja_karma_continuity",
-			quotation: "No being passes from this world to another world; yet karma does not perish, and the fruit of good and evil deeds is reaped where it was sown.",
+			quotation: "No being passes from this world to another world; yet karma does not perish, and the fruit of good and evil deeds is reaped by whence it was sown.",
 			src: "Samadhiraja Sutra",
 			pages: ["Buddhist Sutras", "Eastern Lexicon", "Karma"],
 			ai: true
@@ -885,15 +885,8 @@ const graph = {
 		{
 			index: "arya_arhat_identity",
 			quotation: "The noble one (Arya) is so called because of noble qualities; the Arhat has destroyed the enemy of defilements, crossed the ocean of becoming, and stands firm in the unconditioned truth.",
-			src: "Google Gemini AI",
+			src: "Early Buddhist & Vedic Lexicon (Arya / Arhat Synthesis)",
 			pages: ["Eastern Lexicon", "Dharma"],
-			ai: true
-		},
-		{
-			index: "eckhart_ground_soul",
-			quotation: "The eye with which God sees me is the same eye with which I see Him; my eye and His eye are one eye, one seeing, one knowing, and one love.",
-			src: "Meister Eckhart, Sermons",
-			pages: ["Western Thinkers", "Self-Nature"],
 			ai: true
 		},
 		{
@@ -918,17 +911,15 @@ const graph = {
 			ai: true
 		},
 		{
-			index: "arya_aristocracy_spirit",
-			quotation: "The true nobleman (Arya) is defined not by blood, but by the inner conquest of the self—an elite of spiritual combatants who stand above the conditioned mass of reactions.",
-			src: "Traditionalist Synthesis on Arya and Kingship",
-			pages: ["Eastern Lexicon", "Aristocracy", "Arya"],
-			ai: true
-		},
-		{
       		index: "apparitional_city",
      		"quotation": "This is not the True Nirvana, it is only... My Apparition! The single-vehicle is the only, True Nirvana.",
       		"src": "The Lotus Sutra, Chapter 7: The Parable of the Apparitional City"
-    }
+        },
+		{
+			index: "heidegger_hermeneutic_circle",
+			"quotation" : "This [Hermeneutic Circle] is not a circle in which any random kind of knowledge may move; it is not a metaphor, but the structural expression of the existentiality of Dasein itself.",
+			"src" : "Martin Heidegger, Being and Time"
+		}
 	],
 	rels : [	
 		{
@@ -2050,6 +2041,16 @@ const graph = {
 			start : "hegelian_master",
 			end : "tao_conquest",
 			pages : ["MythOS", "Tao", "Conquest", "Hegel", "Self", "Eternity"]
+		},
+		{
+			start : "diamond_transformation",
+			end : "taoist_yoga",
+			pages : ["Tao", "Yogacara", "Conquest", "Self", "Diamond Sutra"] 
+		},
+		{
+			start : "taoist_yoga",
+			end : "bhagavad_yoga",
+			pages : ["Tao", "Conquest", "Self", "Kant", "Yogacara"]
 		}
 	]
 };
