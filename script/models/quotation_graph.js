@@ -877,7 +877,7 @@ const graph = {
 		},
 		{
 			index: "samadhiraja_karma_continuity",
-			quotation: "No being passes from this world to another world; yet karma does not perish, and the fruit of good and evil deeds is reaped where it was sown.",
+			quotation: "No being passes from this world to another world; yet karma does not perish, and the fruit of good and evil deeds is reaped by whence it was sown.",
 			src: "Samadhiraja Sutra",
 			pages: ["Buddhist Sutras", "Eastern Lexicon", "Karma"],
 			ai: true
