@@ -7,7 +7,7 @@ const menu = {
 	"buddhist_sutras" : ["The Dhammapada", "Vimalakirti Sutra", 
 		"Exalted Sublime Golden Light", "Diamond Sutra", "Heart Sutra", 
 		"The Lotus Sutra", "Nirvana Sutra", "Platform Sutra", "Lankavatara Sutra", 
-		"Samadhiraja Sutra", "Pratyutpanna Sutra", "Culatanhasankhaya Sutra"]
+		"Samadhiraja Sutra"]
 	,	
 	"eastern_glossary" : [ "Arya", "Dependent Origination", 
 		"anatta", "Karma", "Maya", "Yogacara", "Suffering", 
